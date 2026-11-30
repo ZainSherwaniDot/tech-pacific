@@ -87,7 +87,7 @@ export default function Hero() {
               Stock, credit and technical depth behind every shipment.
             </strong>{" "}
             Tech Pacific supplies resellers and integrators across the GCC and
-            MEA with infrastructure from the world’s leading vendors.
+            MEA with infrastructure from the world&apos;s leading vendors.
           </p>
 
           <div className={styles.actions}>
