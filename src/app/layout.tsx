@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Sora, Inter, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
+import Header from "@/components/Header/Header";
+import Footer from "@/components/Footer/Footer";
 
 const sora = Sora({
   variable: "--font-sora",
@@ -28,7 +30,15 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={`${sora.variable} ${inter.variable} ${jetbrainsMono.variable}`} >
-      <body>{children}</body>
+      <body>
+        <Header />
+
+        <main>
+          {children}
+        </main>
+
+        <Footer />
+      </body>
     </html>
   );
 }
