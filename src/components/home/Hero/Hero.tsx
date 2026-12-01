@@ -2,6 +2,7 @@
 "use client";
 
 import React from "react";
+import Link from "next/link";
 import styles from "./Hero.module.css";
 
 const vendors = [
@@ -46,13 +47,9 @@ export default function Hero() {
           </p>
 
           <div className={styles.actions}>
-            <a className="custom-btn custom-btn-primary" href="#resellers">
-              Become a reseller
-            </a>
+            <Link className="custom-btn custom-btn-primary" href="#resellers"> Become a reseller </Link>
 
-            <a className="custom-btn custom-btn-ghost" href="#vendors">
-              Partner as a vendor
-            </a>
+            <Link className="custom-btn custom-btn-ghost" href="#vendors"> Partner as a vendor </Link>
           </div>
 
           <p className={styles.meta}>
@@ -71,7 +68,7 @@ export default function Hero() {
           </div>
 
           {products.map((product, index) => (
-            <a
+            <Link
               className={styles.unit}
               href="#vendors"
               key={product.name}
@@ -93,7 +90,7 @@ export default function Hero() {
                   />
                 ))}
               </div>
-            </a>
+            </Link>
           ))}
 
           <div className={styles.vent} aria-hidden="true">
