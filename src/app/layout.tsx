@@ -32,11 +32,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html lang="en" className={`${sora.variable} ${inter.variable} ${jetbrainsMono.variable}`} >
       <body>
         <Header />
-
-        <main>
-          {children}
-        </main>
-
+        {children}
         <Footer />
       </body>
     </html>

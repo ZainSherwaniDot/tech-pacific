@@ -4,17 +4,7 @@
 import React from "react";
 import Link from "next/link";
 import styles from "./Hero.module.css";
-
-const vendors = [
-  "NVIDIA",
-  "Dell",
-  "Lenovo",
-  "xFusion",
-  "Huawei",
-  "H3C",
-  "Supermicro",
-  "NetApp",
-];
+import Vendors from "@/components/home/Vendors/Vendors";
 
 const products = [
   { name: "NVIDIA", description: "GPU & AI compute" },
@@ -48,7 +38,6 @@ export default function Hero() {
 
           <div className={styles.actions}>
             <Link className="custom-btn custom-btn-primary" href="#resellers"> Become a reseller </Link>
-
             <Link className="custom-btn custom-btn-ghost" href="#vendors"> Partner as a vendor </Link>
           </div>
 
@@ -100,16 +89,7 @@ export default function Hero() {
           </div>
         </aside>
       </div>
-
-      <div className={styles.vendors} id="vendors">
-        <p>Authorized vendor portfolio</p>
-
-        <ul>
-          {vendors.map((vendor) => (
-            <li key={vendor}>{vendor}</li>
-          ))}
-        </ul>
-      </div>
+      <Vendors />
     </div>
   );
 }

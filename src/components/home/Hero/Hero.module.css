@@ -1,7 +1,7 @@
 
 .hero {
   position: relative;
-  min-height: 100vh;
+  min-height: calc(100vh - 90px);
   display: flex;
   flex-direction: column;
   overflow: hidden;
@@ -37,7 +37,7 @@
 
 .main {
   position: relative;
-  z-index: 1;
+  z-index: var(--zee-index-normal);
 
   flex: 1;
 
@@ -114,7 +114,7 @@
 
   margin-right: 8px;
 
-  border-radius: 50%;
+  border-radius: var(--z-border-radius);
 
   background: var(--port);
 
@@ -133,7 +133,7 @@
 
   padding: 14px;
 
-  border-radius: 20px;
+  border-radius: var(--c-border-radius);
 
   background: var(--graphite);
   border: 1px solid var(--line);
@@ -162,7 +162,7 @@
   margin-top: 6px;
   padding: 0 18px;
 
-  border-radius: 10px;
+  border-radius: var(--b-border-radius);
 
   background: linear-gradient(180deg, #26304a, #1f2940);
   border: 1px solid rgba(232, 238, 255, 0.08);
@@ -212,7 +212,7 @@
   width: 8px;
   height: 8px;
 
-  border-radius: 2px;
+  border-radius: var(--sm-border-radius);
 
   background: rgba(232, 238, 255, 0.16);
   text-decoration: none;
@@ -240,7 +240,7 @@
   width: 34px;
   height: 3px;
 
-  border-radius: 2px;
+  border-radius: var(--sm-border-radius);
 
   background: rgba(232, 238, 255, 0.1);
 }
@@ -281,47 +281,6 @@
   }
 }
 
-/* Vendors */
-
-.vendors {
-  position: relative;
-  z-index: 1;
-
-  border-top: 1px solid var(--line);
-
-  padding: 22px clamp(20px, 5vw, 64px);
-
-  display: flex;
-  align-items: center;
-
-  gap: clamp(20px, 4vw, 56px);
-  flex-wrap: wrap;
-}
-
-.vendors p {
-  margin: 0;
-
-  font: 400 12px var(--mono);
-  color: var(--muted);
-}
-
-.vendors ul {
-  display: flex;
-  flex-wrap: wrap;
-
-  gap: 12px clamp(24px, 3.4vw, 52px);
-
-  margin: 0;
-  padding: 0;
-
-  list-style: none;
-
-  font: 600 clamp(15px, 1.5vw, 19px) var(--sora);
-  letter-spacing: -0.01em;
-
-  color: rgba(232, 238, 255, 0.82);
-}
-
 /* Tablet */
 
 @media (max-width: 960px) {
@@ -337,18 +296,3 @@
   }
 }
 
-/* Accessibility */
-
-@media (prefers-reduced-motion: reduce) {
-  .hero *,
-  .hero *::before,
-  .hero *::after {
-    animation: none !important;
-    transition: none !important;
-  }
-
-  .unit {
-    opacity: 1;
-    transform: none;
-  }
-}
