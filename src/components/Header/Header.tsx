@@ -32,7 +32,10 @@ export default function Header() {
       </Link>
       <nav className={styles.nav}>
         <ul className={styles.navList}>
+          <li><Link href="/trade-routes">Trade Routes</Link></li>
+          <li><Link href="/for-resellers">For Resellers</Link></li>
           <li><Link href="/vendors">Vendors</Link></li>
+          <li><Link href="/products">Products</Link></li>
           <li><Link href="/about">About</Link></li>
           <li><Link href="/blog">Blog</Link></li>
           <li><Link href="/careers">Careers</Link></li>
@@ -51,7 +54,10 @@ export default function Header() {
           <ul className={styles.mobileNavList}>
             <li className={styles.mobileMenuClose}><Link href="" onClick={() => setMenuOpen(false)}><SquareX /></Link></li>
             <li><Link href="/" onClick={() => setMenuOpen(false)}>Home</Link></li>
+            <li><Link href="/trade-routes" onClick={() => setMenuOpen(false)}>Trade Routes</Link></li>
+            <li><Link href="/for-resellers" onClick={() => setMenuOpen(false)}>For Resellers</Link></li>
             <li><Link href="/vendors" onClick={() => setMenuOpen(false)}>Vendors</Link></li>
+            <li><Link href="/products" onClick={() => setMenuOpen(false)}>Products</Link></li>
             <li><Link href="/about" onClick={() => setMenuOpen(false)}>About</Link></li>
             <li><Link href="/blog" onClick={() => setMenuOpen(false)}>Blog</Link></li>
             <li><Link href="/careers" onClick={() => setMenuOpen(false)}>Careers</Link></li>
