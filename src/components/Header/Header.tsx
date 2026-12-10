@@ -27,7 +27,7 @@ export default function Header() {
         scrolled ? styles.mainHeaderScrolled : ""
       }`}
     >
-      <Link href="/">
+      <Link href="/" className={styles.logoLink}>
         <Image className={styles.logo} src="/logoTechPacificLight.svg" alt="Tech Pacific Group Logo" width={200} height={60} priority />
       </Link>
       <nav className={styles.nav}>
