@@ -36,14 +36,10 @@ html {
   height: 100%;
 }
 
-html,
-body {
-  max-width: 100dvw;
-  overflow-x: hidden;
-}
-
 body {
   min-height: 100%;
+  max-width: 100%;
+  overflow-x: clip;
   color: var(--ice);
   background: var(--midnight);
   font-family: var(--inter);
