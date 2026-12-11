@@ -7,12 +7,14 @@ import styles from "./Hero.module.css";
 import Vendors from "@/components/home/Vendors/Vendors";
 
 const products = [
-  { name: "NVIDIA", description: "GPU & AI compute" },
-  { name: "Dell", description: "Servers & infrastructure" },
-  { name: "Lenovo", description: "Servers & storage" },
-  { name: "xFusion", description: "Servers & data center" },
-  { name: "Huawei", description: "Networking & storage" },
-  { name: "H3C", description: "SKU H3C-S6850 · Switching" },
+  { name: "Product#1", description: "TP-GCC-001" },
+  { name: "Product#2", description: "TP-GCC-002" },
+  { name: "Product#3", description: "TP-GCC-003" },
+  { name: "Product#4", description: "TP-GCC-004" },
+  { name: "Product#5", description: "TP-GCC-005" },
+  { name: "Product#6", description: "TP-GCC-006" },
+  { name: "Product#7", description: "TP-GCC-007" },
+  { name: "Product#8", description: "TP-GCC-008" },
 ];
 
 export default function Hero() {
