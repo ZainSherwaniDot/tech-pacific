@@ -25,7 +25,7 @@ export default function ProductPortfolio() {
 
   return (
     <section
-      className={`overlaySection sectionMargin ${styles.section}`}
+      className={`overlaySection ${styles.section}`}
       id="products"
       aria-labelledby="products-heading"
     >
