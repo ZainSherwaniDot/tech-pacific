@@ -6,54 +6,6 @@
   display: flex;
   flex-direction: column;
   overflow: hidden;
-
-  --pointer-x: 50%;
-  --pointer-y: 50%;
-  --spotlight-opacity: 0;
-}
-
-.grid {
-  position: absolute;
-  inset: 0;
-  z-index: 0;
-  pointer-events: none;
-  opacity: 0.5;
-  width: 100%;
-  height: 100%;
-
-  -webkit-mask-image: radial-gradient(
-    70% 70% at 70% 50%,
-    #000,
-    transparent
-  );
-
-  mask-image: radial-gradient(
-    70% 70% at 70% 50%,
-    #000,
-    transparent
-  );
-}
-
-.hero::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: 0;
-  pointer-events: none;
-  opacity: var(--spotlight-opacity);
-  background: radial-gradient(
-    420px circle at var(--pointer-x) var(--pointer-y),
-    rgba(34, 211, 238, 0.12),
-    rgba(42, 95, 232, 0.06) 38%,
-    transparent 74%
-  );
-  transition: opacity 260ms ease-out;
-}
-
-@media (hover: none), (prefers-reduced-motion: reduce) {
-  .hero::after {
-    display: none;
-  }
 }
 
 /* Main layout */

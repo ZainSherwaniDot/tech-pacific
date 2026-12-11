@@ -37,6 +37,8 @@ html {
 }
 
 body {
+  position: relative;
+  isolation: isolate;
   min-height: 100%;
   max-width: 100%;
   overflow-x: clip;
@@ -55,10 +57,17 @@ body {
 }
 
 main {
+  position: relative;
+  z-index: 1;
   max-width: 1920px;
   overflow: hidden;
   margin-inline: auto;
   padding: 0 1rem;
+}
+
+body > footer {
+  position: relative;
+  z-index: 1;
 }
 
 * {
