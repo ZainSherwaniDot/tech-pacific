@@ -5,17 +5,7 @@ import React from "react";
 import Link from "next/link";
 import styles from "./Hero.module.css";
 import Vendors from "@/components/home/Vendors/Vendors";
-
-const products = [
-  { name: "Product#1", description: "TP-GCC-001" },
-  { name: "Product#2", description: "TP-GCC-002" },
-  { name: "Product#3", description: "TP-GCC-003" },
-  { name: "Product#4", description: "TP-GCC-004" },
-  { name: "Product#5", description: "TP-GCC-005" },
-  { name: "Product#6", description: "TP-GCC-006" },
-  { name: "Product#7", description: "TP-GCC-007" },
-  { name: "Product#8", description: "TP-GCC-008" },
-];
+import { products } from "@/data/products";
 
 export default function Hero() {
   return (
@@ -51,7 +41,7 @@ export default function Hero() {
 
         <aside
           className={styles.rack}
-          aria-label="Product categories in stock"
+          aria-label="Featured products"
         >
           <div className={styles.rackHead}>
             <span>RACK 01 · DUBAI HUB</span>
@@ -61,13 +51,13 @@ export default function Hero() {
           {products.map((product, index) => (
             <Link
               className={styles.unit}
-              href="#vendors"
-              key={product.name}
+              href={`/products/${product.slug}`}
+              key={product.slug}
               style={{ "--i": index } as React.CSSProperties}
             >
               <div>
                 <b>{product.name}</b>
-                <small>{product.description}</small>
+                <small>{product.category}</small>
               </div>
 
               <div
