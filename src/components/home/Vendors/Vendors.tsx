@@ -8,13 +8,14 @@ const vendors = [
   "Huawei",
   "H3C",
   "Supermicro",
+  "Pure Storage",
   "NetApp",
 ];
 
 export default function Vendors() {
   return (
     <div className={styles.vendors} id="vendors">
-      <p>Authorized vendor portfolio</p>
+      <p>Vendor portfolio</p>
 
       <ul>
         {vendors.map((vendor) => (
