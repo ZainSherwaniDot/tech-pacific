@@ -63,7 +63,7 @@ export default function RegionalReach() {
 
             <div className={`${styles.routeGroup} ${styles.vendorGroup}`}>
               <h3 className={styles.groupHeading}>
-                <span>01 / TIER 1</span>
+                <span>TIER 1</span>
                 Vendor to distributor
               </h3>
               <ul className={styles.locations}>
@@ -91,7 +91,7 @@ export default function RegionalReach() {
 
             <div className={`${styles.routeGroup} ${styles.resellerGroup}`}>
               <h3 className={styles.groupHeading}>
-                <span>02 / TIER 2</span>
+                <span>TIER 2</span>
                 Distributor to reseller
               </h3>
               <ul className={styles.locations}>
