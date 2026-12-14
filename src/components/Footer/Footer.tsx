@@ -114,18 +114,24 @@ export default function Footer() {
         <nav className={styles.footerNav} aria-label="Company navigation">
           <h2>Company</h2>
           <ul>
-            <li><Link href="/#distribution">Distribution model</Link></li>
-            <li><Link href="/#trade-routes">Trade routes</Link></li>
+            <li><Link href="/about">About</Link></li>
             <li><Link href="/products">Products</Link></li>
+            <li><Link href="/trade-routes">Trade routes</Link></li>
+            <li><Link href="/blog">Blog</Link></li>
+            <li><Link href="/careers">Careers</Link></li>
+            <li><Link href="/contact">Contact</Link></li>
           </ul>
         </nav>
 
         <nav className={styles.footerNav} aria-label="Partner navigation">
           <h2>Partners</h2>
           <ul>
-            <li><Link href="/#partner-programs">For resellers</Link></li>
-            <li><Link href="/#partner-programs">For vendors</Link></li>
-            <li><Link href="/#partner-programs">Partner programs</Link></li>
+            <li><Link href="/partners">Partner overview</Link></li>
+            <li><Link href="/for-resellers">For resellers</Link></li>
+            <li><Link href="/vendors">For vendors</Link></li>
+            <li><Link href="/partner-programs">Programs &amp; incentives</Link></li>
+            <li><Link href="/login">Partner login</Link></li>
+            <li><Link href="/partner-application">Become a partner</Link></li>
           </ul>
         </nav>
 
@@ -161,7 +167,7 @@ export default function Footer() {
       </div>
       <div className={styles.footerBase}>
         <span>Tech Pacific Distribution FZCO</span>
-        <Link href="/#contact">Contact the team <span aria-hidden="true">↗</span></Link>
+        <Link href="/contact">Contact the team <span aria-hidden="true">↗</span></Link>
       </div>
     </footer>
   );

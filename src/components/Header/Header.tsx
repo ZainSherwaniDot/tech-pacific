@@ -28,7 +28,7 @@ export default function Header() {
       }`}
     >
       <Link href="/" className={styles.logoLink}>
-        <Image className={styles.logo} src="/logoTechPacificLight.svg" alt="Tech Pacific Group Logo" width={200} height={60} priority />
+        <Image className={styles.logo} src="/logoTechPacificLight.svg" alt="Tech Pacific Distribution FZCO" width={200} height={60} priority />
       </Link>
       <nav className={styles.nav}>
         <ul className={styles.navList}>
@@ -39,12 +39,12 @@ export default function Header() {
           <li><Link href="/about">About</Link></li>
           <li><Link href="/blog">Blog</Link></li>
           <li><Link href="/careers">Careers</Link></li>
-          <li><Link href="/#contact">Contact</Link></li>
+          <li><Link href="/contact">Contact</Link></li>
         </ul>
       </nav>
       <div className={styles.navCta}>
-        <Link href="#login" className="custom-btn custom-btn-ghost custom-btn-sm">Partner login</Link>
-        <Link href="/#contact" className="custom-btn custom-btn-primary custom-btn-sm">Become a partner</Link>
+        <Link href="/login" className="custom-btn custom-btn-ghost custom-btn-sm">Partner login</Link>
+        <Link href="/partner-application" className="custom-btn custom-btn-primary custom-btn-sm">Become a partner</Link>
       </div>
 
       <button className={styles.menuButton} onClick={() => setMenuOpen((open) => !open)} type="button" aria-label="Toggle navigation" aria-expanded={menuOpen} > <Menu /> </button>
