@@ -1,0 +1,73 @@
+"use client";
+
+import type { FormEvent } from "react";
+import styles from "./ContactCTA.module.css";
+
+const contactEmail = "George@techpacificgroup.com";
+
+export default function ContactForm() {
+  function handleSubmit(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+
+    const formData = new FormData(event.currentTarget);
+    const name = String(formData.get("name") ?? "").trim();
+    const company = String(formData.get("company") ?? "").trim();
+    const email = String(formData.get("email") ?? "").trim();
+    const enquiryType = String(formData.get("enquiryType") ?? "General enquiry");
+    const message = String(formData.get("message") ?? "").trim();
+    const subject = `${enquiryType} from ${name}`;
+    const body = [
+      `Name: ${name}`,
+      `Company: ${company || "Not provided"}`,
+      `Email: ${email}`,
+      `Enquiry type: ${enquiryType}`,
+      "",
+      message,
+    ].join("\n");
+
+    window.location.href = `mailto:${contactEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  }
+
+  return (
+    <form className={styles.form} onSubmit={handleSubmit}>
+      <div className={styles.fieldGrid}>
+        <label className={styles.field}>
+          <span>Name <span aria-hidden="true">*</span></span>
+          <input autoComplete="name" name="name" required />
+        </label>
+
+        <label className={styles.field}>
+          <span>Company</span>
+          <input autoComplete="organization" name="company" />
+        </label>
+
+        <label className={styles.field}>
+          <span>Work email <span aria-hidden="true">*</span></span>
+          <input autoComplete="email" name="email" type="email" required />
+        </label>
+
+        <label className={styles.field}>
+          <span>I am a</span>
+          <select defaultValue="Reseller" name="enquiryType">
+            <option>Reseller</option>
+            <option>Vendor</option>
+            <option>Product availability enquiry</option>
+            <option>Other</option>
+          </select>
+        </label>
+
+        <label className={`${styles.field} ${styles.messageField}`}>
+          <span>How can we help? <span aria-hidden="true">*</span></span>
+          <textarea name="message" rows={5} required />
+        </label>
+      </div>
+
+      <div className={styles.formBottom}>
+        <p>The form prepares an email in your mail app with these details.</p>
+        <button className={styles.submitButton} type="submit">
+          Prepare enquiry email <span aria-hidden="true">↗</span>
+        </button>
+      </div>
+    </form>
+  );
+}

@@ -4,6 +4,7 @@ import DistributionModel from "@/components/home/DistributionModel/DistributionM
 import RegionalReach from "@/components/home/RegionalReach/RegionalReach";
 import PartnerPrograms from "@/components/home/PartnerPrograms/PartnerPrograms";
 import ChannelEnablement from "@/components/home/ChannelEnablement/ChannelEnablement";
+import ContactCTA from "@/components/home/ContactCTA/ContactCTA";
 
 export default function Home() {
   return (
@@ -14,6 +15,7 @@ export default function Home() {
       <RegionalReach />
       <ChannelEnablement />
       <PartnerPrograms />
+      <ContactCTA />
     </main>
   );
 }

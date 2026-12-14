@@ -1,0 +1,312 @@
+.section {
+  position: relative;
+  padding: clamp(30px, 5.5vw, 76px);
+  color: var(--ice);
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: clamp(40px, 7vw, 104px);
+  align-items: start;
+}
+
+.contactInfo {
+  max-width: 550px;
+}
+
+.eyebrow {
+  margin-bottom: 14px;
+  color: var(--port);
+  font: 500 10px/1.5 var(--mono);
+  letter-spacing: 0.12em;
+}
+
+.contactInfo h2 {
+  max-width: 12ch;
+  color: var(--ice);
+  font: 700 clamp(36px, 4.4vw, 58px) / 1.03 var(--sora);
+  letter-spacing: -0.05em;
+}
+
+.copy {
+  max-width: 48ch;
+  margin-top: 18px;
+  color: rgba(232, 238, 255, 0.75);
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.contactNote {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 22px;
+  color: var(--ice);
+  font: 400 9px/1.6 var(--mono);
+  letter-spacing: 0.04em;
+}
+
+.contactNote::before {
+  width: 7px;
+  height: 7px;
+  flex: 0 0 auto;
+  background: var(--port);
+  border-radius: 50%;
+  content: "";
+  box-shadow: 0 0 0 4px rgba(34, 211, 238, 0.14);
+}
+
+.directDetails {
+  margin-top: clamp(38px, 5vw, 64px);
+}
+
+.detailHeading {
+  margin-bottom: 8px;
+  color: rgba(232, 238, 255, 0.48);
+  font: 400 8px/1.5 var(--mono);
+  letter-spacing: 0.12em;
+}
+
+.directDetails > a,
+.registeredOffice {
+  display: grid;
+  grid-template-columns: 112px minmax(0, 1fr) 16px;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 0;
+  color: var(--ice);
+  border-bottom: 1px solid rgba(232, 238, 255, 0.15);
+}
+
+.registeredOffice {
+  grid-template-columns: 112px minmax(0, 1fr);
+  border-bottom: 0;
+}
+
+.directDetails > a > span:first-child,
+.registeredOffice > span {
+  color: rgba(232, 238, 255, 0.48);
+  font: 400 8px/1.5 var(--mono);
+  letter-spacing: 0.1em;
+}
+
+.directDetails strong {
+  overflow-wrap: anywhere;
+  color: var(--ice);
+  font: 500 12px/1.5 var(--inter);
+}
+
+.directDetails > a > span:last-child {
+  color: var(--port);
+  transition: transform 160ms ease;
+}
+
+.directDetails > a:hover > span:last-child {
+  transform: translate(2px, -2px);
+}
+
+.formColumn {
+  min-width: 0;
+  padding-top: 4px;
+}
+
+.formHeading {
+  margin-bottom: 25px;
+}
+
+.formHeading .eyebrow {
+  margin-bottom: 8px;
+}
+
+.formHeading > p:last-child {
+  color: rgba(232, 238, 255, 0.72);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.form {
+  width: 100%;
+}
+
+.fieldGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px 18px;
+}
+
+.field {
+  display: grid;
+  gap: 9px;
+  color: rgba(232, 238, 255, 0.72);
+  font: 400 10px/1.5 var(--mono);
+  letter-spacing: 0.04em;
+}
+
+.field > span > span {
+  color: var(--port);
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  min-width: 0;
+  padding: 12px 13px;
+  color: var(--ice);
+  background: rgba(28, 36, 51, 0.72);
+  border: 1px solid rgba(232, 238, 255, 0.17);
+  border-radius: var(--a-border-radius);
+  font: 400 13px/1.5 var(--inter);
+  letter-spacing: normal;
+  transition: border-color 160ms ease, background-color 160ms ease;
+}
+
+.field input,
+.field select {
+  height: 46px;
+}
+
+.field select {
+  color-scheme: dark;
+}
+
+.field textarea {
+  min-height: 132px;
+  resize: vertical;
+}
+
+.field input:hover,
+.field select:hover,
+.field textarea:hover {
+  border-color: rgba(232, 238, 255, 0.34);
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  outline: none;
+  background: rgba(28, 36, 51, 0.94);
+  border-color: var(--port);
+}
+
+.field input::placeholder,
+.field textarea::placeholder {
+  color: rgba(232, 238, 255, 0.42);
+}
+
+.messageField {
+  grid-column: 1 / -1;
+}
+
+.formBottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.formBottom p {
+  max-width: 34ch;
+  color: rgba(232, 238, 255, 0.54);
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.submitButton {
+  display: inline-flex;
+  min-height: 46px;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 0 18px;
+  color: #fff;
+  background: var(--cobalt);
+  border: 1px solid var(--cobalt);
+  border-radius: var(--b-border-radius);
+  font: 600 12px/1.3 var(--sora);
+  cursor: pointer;
+  transition: background-color 160ms ease, border-color 160ms ease, transform 160ms ease;
+}
+
+.submitButton:hover {
+  background: #3b6ff5;
+  border-color: #3b6ff5;
+  transform: translateY(-1px);
+}
+
+.submitButton span {
+  color: var(--port);
+  font: 400 15px/1 var(--inter);
+}
+
+@media (max-width: 900px) {
+  .layout {
+    grid-template-columns: 1fr;
+    gap: 50px;
+  }
+
+  .contactInfo {
+    max-width: 700px;
+  }
+
+  .directDetails {
+    max-width: 640px;
+  }
+}
+
+@media (max-width: 640px) {
+  .section {
+    padding: 28px 20px;
+  }
+
+  .layout {
+    gap: 40px;
+  }
+
+  .fieldGrid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .messageField {
+    grid-column: auto;
+  }
+
+  .formBottom {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .submitButton {
+    width: 100%;
+  }
+}
+
+@media (max-width: 430px) {
+  .directDetails > a,
+  .registeredOffice {
+    grid-template-columns: 1fr 16px;
+    gap: 4px 10px;
+  }
+
+  .registeredOffice {
+    grid-template-columns: 1fr;
+  }
+
+  .directDetails > a > span:first-child,
+  .registeredOffice > span {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .directDetails > a > span:last-child,
+  .field input,
+  .field select,
+  .field textarea,
+  .submitButton {
+    transition: none;
+  }
+}
