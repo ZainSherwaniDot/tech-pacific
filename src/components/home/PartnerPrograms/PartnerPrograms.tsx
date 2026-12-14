@@ -10,9 +10,9 @@ const partnerPaths = [
     description:
       "Get access to infrastructure products and channel support for your customer projects.",
     benefits: [
-      "Product portfolio access",
-      "Partner onboarding and deal registration",
+      "Infrastructure product access",
       "Technical pre-sales support",
+      "Credit terms for qualified resellers",
     ],
     action: "Become a reseller",
     subject: "Reseller partner enquiry",
@@ -25,9 +25,9 @@ const partnerPaths = [
     description:
       "Bring your portfolio to reseller and system integrator partners across the GCC and wider MEA.",
     benefits: [
-      "Regional channel reach",
-      "Vendor program coordination",
-      "One distribution partner for the channel",
+      "GCC and wider MEA reach",
+      "Reseller and integrator relationships",
+      "One distribution partner",
     ],
     action: "Partner as a vendor",
     subject: "Vendor partnership enquiry",
