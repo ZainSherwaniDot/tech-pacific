@@ -1,0 +1,340 @@
+.main {
+  max-width: 1920px;
+  padding-top: 24px;
+  padding-bottom: 100px;
+  margin-inline: auto;
+}
+
+.breadcrumbs {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px clamp(8px, 2vw, 28px);
+  color: rgba(232, 238, 255, 0.48);
+  font: 400 9px/1.5 var(--mono);
+  letter-spacing: 0.04em;
+}
+
+.breadcrumbs a {
+  color: rgba(232, 238, 255, 0.72);
+  transition: color 160ms ease;
+}
+
+.breadcrumbs a:hover {
+  color: var(--port);
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr);
+  align-items: center;
+  gap: clamp(38px, 6vw, 84px);
+  padding: clamp(42px, 6vw, 82px) clamp(8px, 2vw, 28px) clamp(48px, 6.5vw, 78px);
+}
+
+.heroCopy {
+  max-width: 650px;
+}
+
+.eyebrow {
+  margin-bottom: 14px;
+  color: var(--port);
+  font: 500 10px/1.5 var(--mono);
+  letter-spacing: 0.12em;
+}
+
+.heroCopy h1 {
+  max-width: 12ch;
+  color: var(--ice);
+  font: 700 clamp(42px, 5vw, 68px)/1.03 var(--sora);
+  letter-spacing: -0.055em;
+}
+
+.introCopy {
+  max-width: 52ch;
+  margin-top: 20px;
+  color: var(--muted);
+  font-size: clamp(15px, 1.35vw, 18px);
+  line-height: 1.7;
+}
+
+.heroActions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 11px;
+  margin-top: 25px;
+}
+
+.primaryAction,
+.secondaryAction {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 0 16px;
+  border-radius: var(--b-border-radius);
+  font: 600 11px/1.4 var(--sora);
+  transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease, transform 160ms ease;
+}
+
+.primaryAction {
+  color: #fff;
+  background: var(--cobalt);
+}
+
+.primaryAction:hover {
+  background: #3b6ff5;
+  transform: translateY(-1px);
+}
+
+.primaryAction svg {
+  width: 15px;
+  height: 15px;
+  color: var(--port);
+}
+
+.secondaryAction {
+  color: var(--ice);
+  border: 1px solid rgba(232, 238, 255, 0.22);
+}
+
+.secondaryAction:hover {
+  color: var(--port);
+  border-color: var(--port);
+}
+
+.secondaryAction svg {
+  width: 14px;
+  height: 14px;
+}
+
+.stepsPanel {
+  min-width: 0;
+  padding: clamp(20px, 3vw, 30px);
+  color: var(--ice);
+  background: rgba(28, 36, 51, 0.8);
+  border: 1px solid var(--line);
+  border-radius: var(--c-border-radius);
+}
+
+.stepsHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 15px;
+  color: rgba(232, 238, 255, 0.55);
+  border-bottom: 1px solid rgba(232, 238, 255, 0.12);
+  font: 400 8px/1.5 var(--mono);
+  letter-spacing: 0.09em;
+}
+
+.stepsList {
+  display: grid;
+  gap: 9px;
+  margin: 18px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.stepsList li {
+  display: grid;
+  grid-template-columns: 34px minmax(0, 1fr);
+  align-items: center;
+  gap: 12px;
+  min-height: 75px;
+  padding: 12px;
+  background: rgba(232, 238, 255, 0.055);
+  border: 1px solid rgba(232, 238, 255, 0.1);
+  border-radius: var(--b-border-radius);
+}
+
+.stepsList li > span {
+  display: grid;
+  width: 30px;
+  height: 30px;
+  place-items: center;
+  color: var(--port);
+  background: rgba(34, 211, 238, 0.08);
+  border: 1px solid rgba(34, 211, 238, 0.2);
+  border-radius: 50%;
+  font: 400 8px/1 var(--mono);
+}
+
+.stepsList li div {
+  display: grid;
+  gap: 5px;
+}
+
+.stepsList strong {
+  color: var(--ice);
+  font: 600 12px/1.3 var(--sora);
+}
+
+.stepsList small {
+  color: rgba(232, 238, 255, 0.6);
+  font-size: 9px;
+  line-height: 1.45;
+}
+
+.panelNote {
+  margin-top: 16px;
+  color: rgba(232, 238, 255, 0.48);
+  font: 400 8px/1.6 var(--mono);
+}
+
+.formSection {
+  display: grid;
+  grid-template-columns: minmax(0, 0.78fr) minmax(0, 1.22fr);
+  align-items: start;
+  gap: clamp(34px, 5vw, 70px);
+  margin: 0 clamp(8px, 2vw, 28px);
+  padding: clamp(28px, 4.5vw, 52px);
+  color: var(--ice);
+  background: rgba(28, 36, 51, 0.66);
+  border: 1px solid var(--line);
+  border-radius: var(--c-border-radius);
+}
+
+.formIntro {
+  max-width: 540px;
+}
+
+.formIntro h2 {
+  max-width: 13ch;
+  color: var(--ice);
+  font: 700 clamp(32px, 3.8vw, 46px)/1.05 var(--sora);
+  letter-spacing: -0.05em;
+}
+
+.formIntro > p:not(.eyebrow) {
+  max-width: 45ch;
+  margin-top: 15px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.pathLinks {
+  display: grid;
+  max-width: 350px;
+  gap: 0;
+  margin-top: 26px;
+}
+
+.pathLinks a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 13px 0;
+  color: var(--ice);
+  border-bottom: 1px solid rgba(232, 238, 255, 0.13);
+  font: 500 11px/1.4 var(--sora);
+  transition: color 160ms ease;
+}
+
+.pathLinks a:hover {
+  color: var(--port);
+}
+
+.pathLinks svg {
+  width: 14px;
+  height: 14px;
+  color: var(--port);
+}
+
+.formColumn {
+  min-width: 0;
+  padding: clamp(20px, 3vw, 30px);
+  background: var(--midnight);
+  border: 1px solid rgba(232, 238, 255, 0.1);
+  border-radius: var(--b-border-radius);
+}
+
+.formHeading {
+  margin-bottom: 24px;
+}
+
+.formEyebrow {
+  margin-bottom: 7px;
+  color: var(--port);
+  font: 500 9px/1.5 var(--mono);
+  letter-spacing: 0.1em;
+}
+
+.formHeading > p:last-child {
+  color: rgba(232, 238, 255, 0.72);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+@media (max-width: 1000px) {
+  .hero,
+  .formSection {
+    grid-template-columns: 1fr;
+  }
+
+  .heroCopy,
+  .formIntro {
+    max-width: 760px;
+  }
+}
+
+@media (max-width: 760px) {
+  .main {
+    padding-top: 12px;
+    padding-bottom: 64px;
+  }
+
+  .breadcrumbs {
+    padding-inline: 4px;
+  }
+
+  .hero {
+    gap: 32px;
+    padding: 36px 4px 42px;
+  }
+
+  .heroCopy h1 {
+    font-size: clamp(40px, 10vw, 58px);
+  }
+
+  .formSection {
+    gap: 30px;
+    margin-inline: 4px;
+    padding: 24px 20px;
+  }
+}
+
+@media (max-width: 520px) {
+  .heroActions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .heroActions > a {
+    justify-content: center;
+  }
+
+  .stepsHeader {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .formColumn {
+    padding: 18px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .breadcrumbs a,
+  .primaryAction,
+  .secondaryAction,
+  .pathLinks a {
+    transition: none;
+  }
+}

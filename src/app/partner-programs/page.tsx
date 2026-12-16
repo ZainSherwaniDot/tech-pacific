@@ -76,7 +76,7 @@ export default function PartnerProgramsPage() {
         <div className={styles.formColumn}>
           <div className={styles.formHeading}>
             <p className={styles.formEyebrow}>YOUR INTRODUCTION</p>
-            <p>A few details will help frame the conversation.</p>
+            <p>A few details help frame the conversation.</p>
           </div>
           <ContactForm
             enquiryTypes={contributionAreas}

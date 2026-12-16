@@ -7,6 +7,7 @@ const contactEmail = "George@techpacificgroup.com";
 
 export type ContactFormProps = {
   enquiryTypes?: string[];
+  defaultEnquiryType?: string;
   enquiryLabel?: string;
   messageLabel?: string;
   messagePlaceholder?: string;
@@ -24,6 +25,7 @@ const defaultEnquiryTypes = [
 
 export default function ContactForm({
   enquiryTypes = defaultEnquiryTypes,
+  defaultEnquiryType = enquiryTypes[0] ?? "",
   enquiryLabel = "I am a",
   messageLabel = "How can we help?",
   messagePlaceholder,
@@ -75,7 +77,7 @@ export default function ContactForm({
 
         <label className={styles.field}>
           <span>{enquiryLabel}</span>
-          <select defaultValue={enquiryTypes[0] ?? ""} name="enquiryType">
+          <select defaultValue={defaultEnquiryType} name="enquiryType">
             {enquiryTypes.map((type) => (
               <option key={type}>{type}</option>
             ))}
