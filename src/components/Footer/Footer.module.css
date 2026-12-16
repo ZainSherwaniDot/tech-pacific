@@ -145,6 +145,12 @@
   font: 500 12px/1 var(--mono);
 }
 
+.rowIcon svg {
+  width: 17px;
+  height: 17px;
+  stroke-width: 1.8;
+}
+
 .rowArrow {
   color: var(--port);
   font-size: 13px;
@@ -164,58 +170,6 @@
   padding-top: 18px;
   color: rgba(232, 238, 255, 0.57);
   font: 400 8px/1.6 var(--mono);
-}
-
-.socialLinks {
-  display: flex;
-  flex: 0 0 auto;
-  align-items: center;
-  gap: 6px;
-}
-
-.socialLink {
-  display: grid;
-  width: 28px;
-  height: 28px;
-  place-items: center;
-  color: var(--ice);
-  background: rgba(232, 238, 255, 0.08);
-  border: 1px solid rgba(232, 238, 255, 0.12);
-  border-radius: 6px;
-  transition:
-    color 160ms ease,
-    background-color 160ms ease,
-    border-color 160ms ease,
-    transform 160ms ease;
-}
-
-a.socialLink:hover {
-  color: var(--midnight);
-  background: var(--port);
-  border-color: var(--port);
-  transform: translateY(-2px);
-}
-
-.socialPending {
-  color: rgba(232, 238, 255, 0.45);
-}
-
-.socialLink svg {
-  width: 14px;
-  height: 14px;
-  fill: currentColor;
-}
-
-.socialLink svg rect,
-.socialLink svg circle {
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 2;
-}
-
-.socialLink svg .socialDot {
-  fill: currentColor;
-  stroke: none;
 }
 
 .footerBase {
@@ -315,8 +269,7 @@ a.socialLink:hover {
 @media (prefers-reduced-motion: reduce) {
   .footerNav a,
   .footerBase a,
-  .rowArrow,
-  .socialLink {
+  .rowArrow {
     transition: none;
   }
 }
