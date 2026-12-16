@@ -153,7 +153,7 @@
   letter-spacing: 0.1em;
 }
 
-.contactDetails a {
+.contactDetails > a {
   display: grid;
   grid-template-columns: 18px minmax(0, 1fr) 14px;
   align-items: center;
@@ -165,17 +165,17 @@
   transition: color 160ms ease;
 }
 
-.contactDetails a:hover {
+.contactDetails > a:hover {
   color: var(--port);
 }
 
-.contactDetails a svg:first-child {
+.contactDetails > a svg:first-child {
   width: 15px;
   height: 15px;
   color: var(--port);
 }
 
-.contactDetails a svg:last-child {
+.contactDetails > a svg:last-child {
   width: 13px;
   height: 13px;
   color: rgba(232, 238, 255, 0.48);
@@ -287,7 +287,7 @@
   .breadcrumbs a,
   .primaryAction,
   .secondaryAction,
-  .contactDetails a {
+  .contactDetails > a {
     transition: none;
   }
 }
