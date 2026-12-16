@@ -1,0 +1,655 @@
+.main {
+  max-width: 1920px;
+  padding-top: 24px;
+  padding-bottom: 100px;
+  margin-inline: auto;
+}
+
+.breadcrumbs {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px clamp(8px, 2vw, 28px);
+  color: rgba(232, 238, 255, 0.48);
+  font: 400 9px/1.5 var(--mono);
+  letter-spacing: 0.04em;
+}
+
+.breadcrumbs a {
+  color: rgba(232, 238, 255, 0.72);
+  transition: color 160ms ease;
+}
+
+.breadcrumbs a:hover {
+  color: var(--port);
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
+  align-items: center;
+  gap: clamp(38px, 5.5vw, 78px);
+  padding: clamp(42px, 6vw, 82px) clamp(8px, 2vw, 28px) clamp(60px, 7vw, 94px);
+}
+
+.heroCopy {
+  max-width: 610px;
+}
+
+.eyebrow {
+  margin-bottom: 14px;
+  color: var(--port);
+  font: 500 10px/1.5 var(--mono);
+  letter-spacing: 0.12em;
+}
+
+.heroCopy h1 {
+  max-width: 12ch;
+  color: var(--ice);
+  font: 700 clamp(40px, 5vw, 68px)/1.03 var(--sora);
+  letter-spacing: -0.055em;
+}
+
+.introCopy {
+  max-width: 54ch;
+  margin-top: 20px;
+  color: var(--muted);
+  font-size: clamp(15px, 1.4vw, 18px);
+  line-height: 1.7;
+}
+
+.heroActions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 11px;
+  margin-top: 25px;
+}
+
+.primaryAction,
+.secondaryAction,
+.closingPrimary,
+.closingSecondary {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 0 16px;
+  border-radius: var(--b-border-radius);
+  font: 600 11px/1.4 var(--sora);
+  transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease, transform 160ms ease;
+}
+
+.primaryAction,
+.closingPrimary {
+  color: #fff;
+  background: var(--cobalt);
+}
+
+.primaryAction:hover,
+.closingPrimary:hover {
+  background: #3b6ff5;
+  transform: translateY(-1px);
+}
+
+.primaryAction svg,
+.closingPrimary svg {
+  width: 15px;
+  height: 15px;
+  color: var(--port);
+}
+
+.secondaryAction,
+.closingSecondary {
+  color: var(--ice);
+  border: 1px solid rgba(232, 238, 255, 0.22);
+}
+
+.secondaryAction:hover,
+.closingSecondary:hover {
+  color: var(--port);
+  border-color: var(--port);
+}
+
+.channelNote {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 23px;
+  color: rgba(232, 238, 255, 0.68);
+  font: 400 9px/1.5 var(--mono);
+}
+
+.channelNote::before {
+  width: 7px;
+  height: 7px;
+  flex: 0 0 auto;
+  background: var(--port);
+  border-radius: 50%;
+  content: "";
+  box-shadow: 0 0 0 4px rgba(34, 211, 238, 0.13);
+}
+
+.routePanel {
+  min-width: 0;
+  padding: clamp(19px, 2.8vw, 28px);
+  background: rgba(28, 36, 51, 0.72);
+  border: 1px solid var(--line);
+  border-radius: var(--c-border-radius);
+}
+
+.panelHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+  color: rgba(232, 238, 255, 0.58);
+  font: 400 8px/1.5 var(--mono);
+  letter-spacing: 0.09em;
+}
+
+.routeFlow {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(9px, 1.5vw, 16px);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.routeNode {
+  position: relative;
+  display: flex;
+  min-width: 0;
+  min-height: 132px;
+  flex-direction: column;
+  justify-content: center;
+  padding: clamp(11px, 1.4vw, 16px);
+  background: rgba(232, 238, 255, 0.055);
+  border: 1px solid rgba(232, 238, 255, 0.12);
+  border-radius: var(--b-border-radius);
+}
+
+.routeNode:not(:last-child)::after {
+  position: absolute;
+  top: 50%;
+  right: calc(clamp(9px, 1.5vw, 16px) * -0.78);
+  z-index: 1;
+  color: var(--port);
+  content: "→";
+  font: 500 19px/1 var(--inter);
+  transform: translate(50%, -50%);
+}
+
+.routeNode > span {
+  color: var(--port);
+  font: 400 7px/1.5 var(--mono);
+  letter-spacing: 0.04em;
+}
+
+.routeNode strong {
+  margin-top: 9px;
+  color: var(--ice);
+  font: 600 clamp(13px, 1.35vw, 17px)/1.2 var(--sora);
+  letter-spacing: -0.025em;
+}
+
+.routeNode small {
+  margin-top: 7px;
+  color: rgba(232, 238, 255, 0.66);
+  font-size: 8px;
+  line-height: 1.45;
+}
+
+.distributorNode {
+  background: rgba(42, 95, 232, 0.28);
+  border-color: rgba(34, 211, 238, 0.48);
+}
+
+.distributorNode > span {
+  color: var(--ice);
+}
+
+.routeDetails {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 16px;
+  margin-top: 20px;
+  padding-top: 17px;
+  border-top: 1px solid rgba(232, 238, 255, 0.12);
+}
+
+.routeDetails > div > p {
+  margin-bottom: 9px;
+  color: rgba(232, 238, 255, 0.5);
+  font: 400 7px/1.5 var(--mono);
+  letter-spacing: 0.08em;
+}
+
+.routeDetails ul {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.routeDetails li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 3px 6px;
+  color: rgba(232, 238, 255, 0.84);
+  font-size: 8px;
+  line-height: 1.4;
+}
+
+.routeDetails li::before {
+  width: 5px;
+  height: 5px;
+  flex: 0 0 auto;
+  margin-right: 3px;
+  background: var(--cobalt);
+  border-radius: 50%;
+  content: "";
+}
+
+.routeDetails > div:last-child li::before {
+  background: var(--port);
+}
+
+.routeDetails li span {
+  color: rgba(232, 238, 255, 0.5);
+}
+
+.routeNote {
+  margin-top: 14px;
+  color: rgba(232, 238, 255, 0.48);
+  font: 400 8px/1.6 var(--mono);
+}
+
+.capabilitiesSection {
+  padding: clamp(38px, 5.3vw, 68px) clamp(8px, 2vw, 28px) 0;
+}
+
+.sectionHeading {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(250px, 0.76fr);
+  align-items: end;
+  gap: 28px;
+}
+
+.sectionHeading h2,
+.portfolioCopy h2,
+.closing h2 {
+  max-width: 17ch;
+  color: var(--ice);
+  font: 700 clamp(30px, 4vw, 48px)/1.08 var(--sora);
+  letter-spacing: -0.045em;
+}
+
+.sectionHeading > p {
+  max-width: 48ch;
+  margin-bottom: 4px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.capabilityGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: clamp(25px, 4vw, 40px);
+}
+
+.capabilityCard {
+  min-width: 0;
+  min-height: 255px;
+  padding: clamp(19px, 2.3vw, 28px);
+  background: rgba(28, 36, 51, 0.72);
+  border: 1px solid var(--line);
+  border-radius: var(--b-border-radius);
+}
+
+.capabilityMeta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  color: rgba(232, 238, 255, 0.52);
+  font: 400 8px/1.5 var(--mono);
+  letter-spacing: 0.05em;
+}
+
+.capabilityMeta span:first-child {
+  color: var(--port);
+}
+
+.capabilityCard h3 {
+  margin-top: 38px;
+  color: var(--ice);
+  font: 600 clamp(18px, 1.7vw, 22px)/1.25 var(--sora);
+  letter-spacing: -0.025em;
+}
+
+.capabilityCard p {
+  margin-top: 11px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.65;
+}
+
+.portfolioSection {
+  margin: clamp(58px, 8vw, 96px) clamp(8px, 2vw, 28px) 0;
+  padding: clamp(26px, 4vw, 44px);
+  color: var(--midnight);
+  background: var(--ice);
+  border: 1px solid rgba(232, 238, 255, 0.65);
+  border-radius: var(--c-border-radius);
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.2);
+}
+
+.portfolioCopy {
+  max-width: 760px;
+}
+
+.portfolioCopy .eyebrow {
+  color: var(--cobalt);
+}
+
+.portfolioCopy h2 {
+  color: var(--midnight);
+  font-size: clamp(28px, 3.5vw, 42px);
+}
+
+.portfolioCopy > p:not(.eyebrow) {
+  max-width: 62ch;
+  margin-top: 13px;
+  color: rgba(14, 26, 58, 0.68);
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.brandList {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 9px;
+  margin: 25px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.brandList li {
+  padding: 9px 12px;
+  color: var(--midnight);
+  background: rgba(42, 95, 232, 0.07);
+  border: 1px solid rgba(42, 95, 232, 0.13);
+  border-radius: var(--a-border-radius);
+  font: 600 11px/1.35 var(--sora);
+}
+
+.portfolioNote {
+  margin-top: 16px;
+  color: rgba(14, 26, 58, 0.55);
+  font: 400 9px/1.6 var(--mono);
+}
+
+.programPanel {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 22px;
+  margin: clamp(20px, 3vw, 30px) clamp(8px, 2vw, 28px) 0;
+  padding: clamp(20px, 3vw, 28px);
+  color: var(--ice);
+  background: var(--cobalt);
+  border: 1px solid rgba(34, 211, 238, 0.3);
+  border-radius: var(--c-border-radius);
+  box-shadow: 0 20px 54px rgba(0, 0, 0, 0.2);
+}
+
+.programLabel {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  color: rgba(232, 238, 255, 0.84);
+  font: 500 8px/1.5 var(--mono);
+  letter-spacing: 0.11em;
+  white-space: nowrap;
+}
+
+.programLabel > span {
+  width: 7px;
+  height: 7px;
+  flex: 0 0 auto;
+  background: var(--port);
+  border-radius: 50%;
+  box-shadow: 0 0 0 4px rgba(34, 211, 238, 0.13);
+}
+
+.programCopy h2 {
+  color: #fff;
+  font: 600 clamp(17px, 1.8vw, 21px)/1.25 var(--sora);
+  letter-spacing: -0.02em;
+}
+
+.programCopy p {
+  margin-top: 5px;
+  color: rgba(232, 238, 255, 0.76);
+  font-size: 11px;
+  line-height: 1.55;
+}
+
+.programAction {
+  display: inline-flex;
+  min-height: 42px;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 0 15px;
+  color: var(--midnight);
+  background: var(--ice);
+  border-radius: var(--b-border-radius);
+  font: 600 10px/1.4 var(--sora);
+  white-space: nowrap;
+  transition: background-color 160ms ease, transform 160ms ease;
+}
+
+.programAction:hover {
+  background: #fff;
+  transform: translateY(-1px);
+}
+
+.programAction svg {
+  width: 14px;
+  height: 14px;
+}
+
+.closing {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 30px;
+  margin: clamp(60px, 9vw, 112px) clamp(8px, 2vw, 28px) 0;
+  padding-top: 28px;
+  border-top: 1px solid var(--line);
+}
+
+.closing h2 {
+  max-width: 17ch;
+  font-size: clamp(26px, 3.4vw, 40px);
+}
+
+.closingActions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.closingSecondary {
+  color: var(--ice);
+  border: 1px solid rgba(232, 238, 255, 0.22);
+}
+
+@media (max-width: 1000px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .heroCopy {
+    max-width: 760px;
+  }
+
+  .sectionHeading {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .programPanel {
+    grid-template-columns: 1fr auto;
+  }
+
+  .programLabel {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 700px) {
+  .main {
+    padding-top: 12px;
+    padding-bottom: 64px;
+  }
+
+  .breadcrumbs {
+    padding-inline: 4px;
+  }
+
+  .hero {
+    gap: 34px;
+    padding: 36px 4px 54px;
+  }
+
+  .heroCopy h1 {
+    font-size: clamp(38px, 11vw, 56px);
+  }
+
+  .heroActions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .heroActions > a {
+    justify-content: center;
+  }
+
+  .routePanel {
+    padding: 18px;
+  }
+
+  .routeFlow {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .routeNode {
+    min-height: 95px;
+    padding: 14px;
+  }
+
+  .routeNode:not(:last-child)::after {
+    top: auto;
+    right: 50%;
+    bottom: -14px;
+    content: "↓";
+    transform: translate(50%, 50%);
+  }
+
+  .routeNode strong {
+    margin-top: 7px;
+  }
+
+  .routeNode small {
+    margin-top: 5px;
+  }
+
+  .routeDetails {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .capabilitiesSection {
+    padding: 24px 4px 0;
+  }
+
+  .capabilityGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .capabilityCard {
+    min-height: 210px;
+  }
+
+  .portfolioSection {
+    margin: 58px 4px 0;
+    padding: 24px 20px;
+  }
+
+  .programPanel {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    margin-inline: 4px;
+    padding: 21px;
+  }
+
+  .programLabel {
+    grid-column: auto;
+  }
+
+  .programAction {
+    justify-self: start;
+  }
+
+  .closing {
+    align-items: flex-start;
+    flex-direction: column;
+    margin-inline: 4px;
+  }
+}
+
+@media (max-width: 420px) {
+  .panelHeader {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .routeNode small {
+    font-size: 8px;
+  }
+
+  .programAction {
+    width: 100%;
+  }
+
+  .closingActions {
+    width: 100%;
+    align-items: stretch;
+    flex-direction: column;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .breadcrumbs a,
+  .primaryAction,
+  .secondaryAction,
+  .closingPrimary,
+  .closingSecondary,
+  .programAction {
+    transition: none;
+  }
+}
