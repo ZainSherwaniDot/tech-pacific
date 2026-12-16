@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import PH from "@/components/PlaceHolder/PlaceHolder";
+import PlaceHolder from "@/components/PlaceHolder/PlaceHolder";
 
 export const metadata: Metadata = {
   title: "Partner Programs | Tech Pacific Distribution FZCO",
@@ -9,6 +9,6 @@ export const metadata: Metadata = {
 
 export default function PartnerProgramsPage() {
   return (
-    <PH />
+    <PlaceHolder />
   );
 }
