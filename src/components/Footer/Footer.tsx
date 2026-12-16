@@ -128,7 +128,7 @@ export default function Footer() {
           <ul>
             <li><Link href="/partners">Partner overview</Link></li>
             <li><Link href="/for-resellers">For resellers</Link></li>
-            <li><Link href="/vendors">For vendors</Link></li>
+            <li><Link href="/for-vendors">For vendors</Link></li>
             <li><Link href="/partner-programs">Programs &amp; incentives</Link></li>
             <li><Link href="/login">Partner login</Link></li>
             <li><Link href="/partner-application">Become a partner</Link></li>
