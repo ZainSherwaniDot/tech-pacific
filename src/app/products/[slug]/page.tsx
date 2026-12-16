@@ -74,7 +74,7 @@ async function ProductContent({ params }: ProductPageProps) {
           <div className={styles.actions}>
             <a
               className={styles.primaryAction}
-              href={`mailto:George@techpacificgroup.com?subject=${emailSubject}`}
+              href={`mailto:Zain.Sherwani@TechPacificGroup.com?subject=${emailSubject}`}
             >
               Request current availability
             </a>

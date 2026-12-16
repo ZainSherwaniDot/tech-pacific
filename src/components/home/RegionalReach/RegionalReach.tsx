@@ -1,6 +1,6 @@
 import styles from "./RegionalReach.module.css";
 
-const contactEmail = "George@techpacificgroup.com";
+const contactEmail = "Zain.Sherwani@TechPacificGroup.com";
 
 const vendorOrigins = [
   { city: "Santa Clara", country: "United States" },

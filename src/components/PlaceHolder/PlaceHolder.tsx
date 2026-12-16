@@ -71,7 +71,7 @@ export default function PlaceHolder({
             <a className={styles.primaryAction} href="#interest-form">
               {primaryButtonText} <ArrowRight aria-hidden="true" />
             </a>
-            <a className={styles.secondaryAction} href="mailto:George@techpacificgroup.com">
+            <a className={styles.secondaryAction} href="mailto:Zain.Sherwani@TechPacificGroup.com">
               Email Tech Pacific <ArrowUpRight aria-hidden="true" />
             </a>
           </div>
@@ -86,9 +86,9 @@ export default function PlaceHolder({
 
           <div className={styles.contactDetails}>
             <p>Prefer to reach us directly?</p>
-            <a href="mailto:George@techpacificgroup.com">
+            <a href="mailto:Zain.Sherwani@TechPacificGroup.com">
               <Mail aria-hidden="true" />
-              George@techpacificgroup.com
+              Zain.Sherwani@TechPacificGroup.com
               <ArrowUpRight aria-hidden="true" />
             </a>
             <a href="tel:+971585185929">

@@ -1,6 +1,6 @@
 import styles from "./PartnerPrograms.module.css";
 
-const contactEmail = "George@techpacificgroup.com";
+const contactEmail = "Zain.Sherwani@TechPacificGroup.com";
 
 const partnerPaths = [
   {

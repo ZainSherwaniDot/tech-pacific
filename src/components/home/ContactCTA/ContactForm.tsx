@@ -3,7 +3,7 @@
 import type { FormEvent } from "react";
 import styles from "./ContactCTA.module.css";
 
-const contactEmail = "George@techpacificgroup.com";
+const contactEmail = "Zain.Sherwani@TechPacificGroup.com";
 
 export type ContactFormProps = {
   enquiryTypes?: string[];

@@ -54,11 +54,11 @@ export default function Footer() {
             <span>TPD / UAE</span>
           </div>
 
-          <a className={styles.contactRow} href="mailto:George@techpacificgroup.com">
+          <a className={styles.contactRow} href="mailto:Zain.Sherwani@TechPacificGroup.com">
             <span className={styles.rowIcon} aria-hidden="true"><Mail /></span>
             <span>
               <small>EMAIL</small>
-              <strong>George@techpacificgroup.com</strong>
+              <strong>Zain.Sherwani@TechPacificGroup.com</strong>
             </span>
             <span className={styles.rowArrow} aria-hidden="true">↗</span>
           </a>

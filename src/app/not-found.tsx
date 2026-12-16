@@ -44,11 +44,11 @@ export default function NotFound() {
               Need help finding the right information?
             </p>
 
-            <a className={styles.contactRow} href="mailto:George@techpacificgroup.com">
+            <a className={styles.contactRow} href="mailto:Zain.Sherwani@TechPacificGroup.com">
               <span className={styles.contactIcon} aria-hidden="true"><Mail /></span>
               <span className={styles.contactCopy}>
                 <small>EMAIL</small>
-                <strong>George@techpacificgroup.com</strong>
+                <strong>Zain.Sherwani@TechPacificGroup.com</strong>
               </span>
               <span className={styles.arrow} aria-hidden="true">↗</span>
             </a>

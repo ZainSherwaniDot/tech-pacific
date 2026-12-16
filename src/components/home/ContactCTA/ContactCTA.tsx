@@ -1,7 +1,7 @@
 import ContactForm from "./ContactForm";
 import styles from "./ContactCTA.module.css";
 
-const email = "George@techpacificgroup.com";
+const email = "Zain.Sherwani@TechPacificGroup.com";
 const phone = "+971 58 518 5929";
 
 export default function ContactCTA() {

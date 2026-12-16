@@ -55,9 +55,9 @@ export default function ContactPage() {
 
             <div className={contactStyles.directDetails}>
               <p className={contactStyles.detailHeading}>DIRECT CONTACT</p>
-              <a href="mailto:George@techpacificgroup.com">
+              <a href="mailto:Zain.Sherwani@TechPacificGroup.com">
                 <span>EMAIL</span>
-                <strong>George@techpacificgroup.com</strong>
+                <strong>Zain.Sherwani@TechPacificGroup.com</strong>
                 <span aria-hidden="true">↗</span>
               </a>
               <a href="tel:+971585185929">

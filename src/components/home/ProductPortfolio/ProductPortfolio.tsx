@@ -5,7 +5,7 @@ import Link from "next/link";
 import { products } from "@/data/products";
 import styles from "./ProductPortfolio.module.css";
 
-const contactEmail = "George@techpacificgroup.com";
+const contactEmail = "Zain.Sherwani@TechPacificGroup.com";
 const contactPhone = "+971 58 518 5929";
 
 export default function ProductPortfolio() {
