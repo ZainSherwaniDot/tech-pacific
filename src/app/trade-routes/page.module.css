@@ -1,0 +1,796 @@
+.main {
+  max-width: 1920px;
+  padding-top: 24px;
+  padding-bottom: 100px;
+  margin-inline: auto;
+}
+
+.breadcrumbs {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px clamp(8px, 2vw, 28px);
+  color: rgba(232, 238, 255, 0.48);
+  font: 400 9px/1.5 var(--mono);
+  letter-spacing: 0.04em;
+}
+
+.breadcrumbs a {
+  color: rgba(232, 238, 255, 0.72);
+  transition: color 160ms ease;
+}
+
+.breadcrumbs a:hover {
+  color: var(--port);
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  align-items: center;
+  gap: clamp(38px, 6vw, 88px);
+  padding: clamp(42px, 6vw, 82px) clamp(8px, 2vw, 28px) clamp(60px, 7vw, 94px);
+}
+
+.heroCopy {
+  max-width: 650px;
+}
+
+.eyebrow {
+  margin-bottom: 14px;
+  color: var(--port);
+  font: 500 10px/1.5 var(--mono);
+  letter-spacing: 0.12em;
+}
+
+.heroCopy h1 {
+  max-width: 12ch;
+  color: var(--ice);
+  font: 700 clamp(42px, 5.3vw, 72px)/1.02 var(--sora);
+  letter-spacing: -0.055em;
+}
+
+.introCopy {
+  max-width: 55ch;
+  margin-top: 20px;
+  color: var(--muted);
+  font-size: clamp(15px, 1.4vw, 18px);
+  line-height: 1.7;
+}
+
+.heroActions,
+.closingActions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 11px;
+}
+
+.heroActions {
+  margin-top: 25px;
+}
+
+.primaryAction,
+.secondaryAction,
+.closingPrimary,
+.closingSecondary {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 0 16px;
+  border-radius: var(--b-border-radius);
+  font: 600 11px/1.4 var(--sora);
+  transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease, transform 160ms ease;
+}
+
+.primaryAction,
+.closingPrimary {
+  color: #fff;
+  background: var(--cobalt);
+}
+
+.primaryAction:hover,
+.closingPrimary:hover {
+  background: #3b6ff5;
+  transform: translateY(-1px);
+}
+
+.primaryAction svg,
+.closingPrimary svg {
+  width: 15px;
+  height: 15px;
+  color: var(--port);
+}
+
+.secondaryAction,
+.closingSecondary {
+  color: var(--ice);
+  border: 1px solid rgba(232, 238, 255, 0.22);
+}
+
+.secondaryAction:hover,
+.closingSecondary:hover {
+  color: var(--port);
+  border-color: var(--port);
+}
+
+.channelCard {
+  min-width: 0;
+  padding: clamp(20px, 3vw, 30px);
+  background: rgba(28, 36, 51, 0.8);
+  border: 1px solid var(--line);
+  border-radius: var(--c-border-radius);
+  box-shadow: 0 22px 70px rgba(0, 0, 0, 0.16);
+}
+
+.cardHeader,
+.routePanelHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  color: rgba(232, 238, 255, 0.56);
+  font: 400 8px/1.5 var(--mono);
+  letter-spacing: 0.09em;
+}
+
+.channelFlow {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(10px, 1.6vw, 18px);
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.flowStep {
+  position: relative;
+  display: flex;
+  min-width: 0;
+  min-height: 145px;
+  flex-direction: column;
+  justify-content: center;
+  padding: clamp(12px, 1.5vw, 18px);
+  background: rgba(232, 238, 255, 0.055);
+  border: 1px solid rgba(232, 238, 255, 0.12);
+  border-radius: var(--b-border-radius);
+}
+
+.flowStep:not(:last-child)::after {
+  position: absolute;
+  top: 50%;
+  right: calc(clamp(10px, 1.6vw, 18px) * -0.8);
+  z-index: 1;
+  color: var(--port);
+  content: "→";
+  font: 500 18px/1 var(--inter);
+  transform: translate(50%, -50%);
+}
+
+.flowStep > span,
+.hubTag {
+  color: var(--port);
+  font: 400 7px/1.5 var(--mono);
+  letter-spacing: 0.06em;
+}
+
+.flowStep strong {
+  margin-top: 9px;
+  color: var(--ice);
+  font: 600 clamp(14px, 1.45vw, 19px)/1.2 var(--sora);
+  letter-spacing: -0.025em;
+}
+
+.flowStep small {
+  margin-top: 8px;
+  color: rgba(232, 238, 255, 0.64);
+  font-size: 9px;
+  line-height: 1.45;
+}
+
+.hubStep {
+  background: rgba(42, 95, 232, 0.28);
+  border-color: rgba(34, 211, 238, 0.48);
+}
+
+.hubStep > span {
+  color: var(--ice);
+}
+
+.channelRule,
+.endUserRule {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: rgba(232, 238, 255, 0.7);
+  font: 400 9px/1.6 var(--mono);
+}
+
+.channelRule {
+  margin-top: 18px;
+}
+
+.channelRule > span,
+.endUserRule > span {
+  width: 7px;
+  height: 7px;
+  flex: 0 0 auto;
+  background: var(--port);
+  border-radius: 50%;
+  box-shadow: 0 0 0 4px rgba(34, 211, 238, 0.12);
+}
+
+.routesSection,
+.handoffsSection {
+  padding: clamp(40px, 6vw, 76px) clamp(8px, 2vw, 28px) 0;
+}
+
+.sectionHeading {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(250px, 0.7fr);
+  align-items: end;
+  gap: 28px;
+  margin-bottom: clamp(24px, 4vw, 38px);
+}
+
+.sectionHeading h2,
+.supportHeading h2,
+.closing h2 {
+  max-width: 17ch;
+  color: var(--ice);
+  font: 700 clamp(30px, 4vw, 48px)/1.08 var(--sora);
+  letter-spacing: -0.045em;
+}
+
+.sectionHeading > p {
+  max-width: 48ch;
+  margin-bottom: 4px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.routePanel {
+  padding: clamp(20px, 3vw, 30px);
+  color: var(--ice);
+  background: rgba(28, 36, 51, 0.8);
+  border: 1px solid var(--line);
+  border-radius: var(--c-border-radius);
+}
+
+.routePanelHeader {
+  padding-bottom: 17px;
+  border-bottom: 1px solid rgba(232, 238, 255, 0.12);
+}
+
+.routeGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 42px minmax(150px, 0.62fr) 42px minmax(0, 1fr);
+  align-items: center;
+  gap: 12px;
+  padding-block: 26px 22px;
+}
+
+.locationGroup {
+  min-width: 0;
+}
+
+.locationHeading {
+  margin-bottom: 13px;
+}
+
+.locationHeading > span {
+  color: var(--port);
+  font: 400 7px/1.5 var(--mono);
+  letter-spacing: 0.055em;
+}
+
+.locationHeading h3 {
+  margin-top: 6px;
+  color: var(--ice);
+  font: 600 18px/1.25 var(--sora);
+  letter-spacing: -0.025em;
+}
+
+.locationList {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.locationList li {
+  display: flex;
+  min-height: 49px;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 11px;
+  background: rgba(232, 238, 255, 0.055);
+  border: 1px solid rgba(232, 238, 255, 0.1);
+  border-radius: var(--a-border-radius);
+}
+
+.locationDot {
+  width: 7px;
+  height: 7px;
+  flex: 0 0 auto;
+  background: var(--cobalt);
+  border-radius: 50%;
+  box-shadow: 0 0 9px rgba(42, 95, 232, 0.72);
+}
+
+.resellerGroup .locationDot {
+  background: var(--port);
+  box-shadow: 0 0 9px rgba(34, 211, 238, 0.72);
+}
+
+.locationList strong,
+.locationList small {
+  display: block;
+}
+
+.locationList strong {
+  color: var(--ice);
+  font: 500 10px/1.3 var(--inter);
+}
+
+.locationList small {
+  margin-top: 3px;
+  color: rgba(232, 238, 255, 0.55);
+  font-size: 8px;
+  line-height: 1.3;
+}
+
+.routeConnector {
+  display: flex;
+  align-items: center;
+  color: var(--cobalt);
+  margin-top: 50px;
+}
+
+.routeConnector > span {
+  height: 1px;
+  flex: 1 1 auto;
+  background: repeating-linear-gradient(90deg, var(--cobalt) 0 5px, transparent 5px 9px);
+}
+
+.routeConnector svg {
+  width: 15px;
+  height: 15px;
+  flex: 0 0 auto;
+  margin-left: -3px;
+}
+
+.outboundConnector {
+  color: var(--port);
+}
+
+.outboundConnector > span {
+  background: var(--port);
+}
+
+.hubCard {
+  position: relative;
+  display: flex;
+  min-height: 186px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 12px;
+  text-align: center;
+  background: var(--cobalt);
+  border: 1px solid rgba(34, 211, 238, 0.46);
+  border-radius: var(--c-border-radius);
+  box-shadow: 0 0 0 8px rgba(42, 95, 232, 0.12), 0 15px 34px rgba(0, 0, 0, 0.2);
+  margin-top: 50px;
+}
+
+.hubTag {
+  color: rgba(255, 255, 255, 0.74);
+}
+
+.hubPulse {
+  width: 11px;
+  height: 11px;
+  margin-top: 19px;
+  background: var(--port);
+  border-radius: 50%;
+  box-shadow: 0 0 0 6px rgba(34, 211, 238, 0.14), 0 0 16px rgba(34, 211, 238, 0.72);
+}
+
+.hubCard strong {
+  margin-top: 17px;
+  color: #fff;
+  font: 600 19px/1.2 var(--sora);
+  letter-spacing: -0.03em;
+}
+
+.hubCard small {
+  margin-top: 5px;
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 8px;
+}
+
+.hubFoot {
+  margin-top: 15px;
+  color: rgba(255, 255, 255, 0.55);
+  font: 400 6px/1.5 var(--mono);
+  letter-spacing: 0.12em;
+}
+
+.routeNote {
+  padding-top: 14px;
+  color: rgba(232, 238, 255, 0.48);
+  border-top: 1px solid rgba(232, 238, 255, 0.12);
+  font: 400 8px/1.6 var(--mono);
+}
+
+.handoffsSection {
+  padding-top: clamp(58px, 8vw, 96px);
+}
+
+.handoffGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.handoffCard {
+  position: relative;
+  min-height: 310px;
+  padding: clamp(24px, 3.4vw, 38px);
+  overflow: hidden;
+  background: rgba(28, 36, 51, 0.8);
+  border: 1px solid var(--line);
+  border-radius: var(--c-border-radius);
+}
+
+.handoffCard::after {
+  position: absolute;
+  right: -55px;
+  bottom: -88px;
+  width: 220px;
+  height: 220px;
+  border: 1px solid rgba(42, 95, 232, 0.26);
+  border-radius: 50%;
+  box-shadow: 0 0 0 22px rgba(42, 95, 232, 0.035), 0 0 0 44px rgba(42, 95, 232, 0.025);
+  content: "";
+  pointer-events: none;
+}
+
+.resellerHandoff::after {
+  border-color: rgba(34, 211, 238, 0.22);
+  box-shadow: 0 0 0 22px rgba(34, 211, 238, 0.03), 0 0 0 44px rgba(34, 211, 238, 0.02);
+}
+
+.handoffNumber {
+  position: absolute;
+  top: 22px;
+  right: 24px;
+  color: rgba(232, 238, 255, 0.32);
+  font: 400 9px/1.5 var(--mono);
+}
+
+.handoffTier {
+  color: var(--port);
+  font: 400 8px/1.5 var(--mono);
+  letter-spacing: 0.08em;
+}
+
+.handoffCard h3 {
+  position: relative;
+  z-index: 1;
+  max-width: 18ch;
+  margin-top: 22px;
+  color: var(--ice);
+  font: 600 clamp(20px, 2.1vw, 27px)/1.18 var(--sora);
+  letter-spacing: -0.035em;
+}
+
+.handoffCard > p:not(.handoffTier) {
+  position: relative;
+  z-index: 1;
+  max-width: 48ch;
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.textLink {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 24px;
+  color: var(--ice);
+  font: 600 10px/1.4 var(--sora);
+  transition: color 160ms ease;
+}
+
+.textLink:hover {
+  color: var(--port);
+}
+
+.textLink svg {
+  width: 14px;
+  height: 14px;
+}
+
+.endUserRule {
+  margin-top: 20px;
+  color: rgba(232, 238, 255, 0.66);
+}
+
+.supportSection {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  align-items: center;
+  gap: clamp(28px, 5vw, 64px);
+  margin: clamp(62px, 8vw, 96px) clamp(8px, 2vw, 28px) 0;
+  padding: clamp(26px, 4vw, 48px);
+  color: var(--midnight);
+  background: var(--ice);
+  border: 1px solid rgba(232, 238, 255, 0.7);
+  border-radius: var(--c-border-radius);
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.2);
+}
+
+.supportHeading .eyebrow {
+  color: var(--cobalt);
+}
+
+.supportHeading h2 {
+  max-width: 15ch;
+  color: var(--midnight);
+  font-size: clamp(28px, 3.3vw, 40px);
+}
+
+.supportHeading > p:last-child {
+  max-width: 45ch;
+  margin-top: 14px;
+  color: rgba(14, 26, 58, 0.68);
+  font-size: 12px;
+  line-height: 1.65;
+}
+
+.supportGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 9px;
+}
+
+.supportCard {
+  display: grid;
+  grid-template-columns: 34px minmax(120px, 0.56fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+  background: rgba(255, 255, 255, 0.76);
+  border: 1px solid rgba(14, 26, 58, 0.1);
+  border-radius: var(--b-border-radius);
+}
+
+.supportCard > span {
+  color: var(--cobalt);
+  font: 400 8px/1.5 var(--mono);
+}
+
+.supportCard h3 {
+  color: var(--midnight);
+  font: 600 12px/1.35 var(--sora);
+}
+
+.supportCard p {
+  color: rgba(14, 26, 58, 0.65);
+  font-size: 9px;
+  line-height: 1.55;
+}
+
+.closing {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 30px;
+  margin: clamp(62px, 9vw, 112px) clamp(8px, 2vw, 28px) 0;
+  padding-top: 28px;
+  border-top: 1px solid var(--line);
+}
+
+.closing h2 {
+  max-width: 16ch;
+  font-size: clamp(27px, 3.4vw, 40px);
+}
+
+@media (max-width: 1050px) {
+  .hero,
+  .supportSection {
+    grid-template-columns: 1fr;
+  }
+
+  .heroCopy {
+    max-width: 760px;
+  }
+
+  .channelCard {
+    max-width: 840px;
+  }
+
+  .routeGrid {
+    grid-template-columns: minmax(0, 1fr) 34px minmax(140px, 0.6fr) 34px minmax(0, 1fr);
+    gap: 8px;
+  }
+
+  .sectionHeading {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+}
+
+@media (max-width: 760px) {
+  .main {
+    padding-top: 12px;
+    padding-bottom: 64px;
+  }
+
+  .breadcrumbs {
+    padding-inline: 4px;
+  }
+
+  .hero {
+    gap: 34px;
+    padding: 36px 4px 50px;
+  }
+
+  .heroCopy h1 {
+    font-size: clamp(40px, 10vw, 60px);
+  }
+
+  .channelCard {
+    padding: 18px;
+  }
+
+  .channelFlow {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    margin-top: 17px;
+  }
+
+  .flowStep {
+    min-height: 92px;
+    padding: 14px;
+  }
+
+  .flowStep:not(:last-child)::after {
+    top: auto;
+    right: 50%;
+    bottom: -13px;
+    content: "↓";
+    transform: translate(50%, 50%);
+  }
+
+  .routesSection,
+  .handoffsSection {
+    padding: 24px 4px 0;
+  }
+
+  .routeGrid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    padding-block: 21px 18px;
+  }
+
+  .routeConnector {
+    width: 2px;
+    height: 30px;
+    flex-direction: column;
+    justify-self: center;
+    color: var(--cobalt);
+  }
+
+  .routeConnector > span {
+    width: 1px;
+    height: auto;
+    flex: 1 1 auto;
+    background: repeating-linear-gradient(180deg, var(--cobalt) 0 5px, transparent 5px 9px);
+  }
+
+  .routeConnector svg {
+    width: 15px;
+    height: 15px;
+    margin-top: -4px;
+    margin-left: 0;
+    transform: rotate(90deg);
+  }
+
+  .outboundConnector > span {
+    background: var(--port);
+  }
+
+  .hubCard {
+    min-height: 150px;
+  }
+
+  .locationHeading {
+    margin-bottom: 10px;
+  }
+
+  .locationList {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .locationList li {
+    min-height: 58px;
+  }
+
+  .handoffGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .handoffCard {
+    min-height: 270px;
+  }
+
+  .supportSection {
+    margin-inline: 4px;
+    padding: 24px 20px;
+  }
+
+  .closing {
+    align-items: flex-start;
+    flex-direction: column;
+    margin-inline: 4px;
+  }
+}
+
+@media (max-width: 520px) {
+  .cardHeader,
+  .routePanelHeader {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .heroActions,
+  .closingActions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .heroActions > a,
+  .closingActions > a {
+    justify-content: center;
+  }
+
+  .routePanel {
+    padding: 18px;
+  }
+
+  .locationList {
+    grid-template-columns: 1fr;
+  }
+
+  .supportCard {
+    grid-template-columns: 24px minmax(0, 1fr);
+    gap: 6px 12px;
+  }
+
+  .supportCard p {
+    grid-column: 2;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .breadcrumbs a,
+  .primaryAction,
+  .secondaryAction,
+  .closingPrimary,
+  .closingSecondary,
+  .textLink {
+    transition: none;
+  }
+}
