@@ -1,0 +1,667 @@
+.main {
+  max-width: 1920px;
+  padding-top: 24px;
+  padding-bottom: 100px;
+  margin-inline: auto;
+}
+
+.breadcrumbs {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px clamp(8px, 2vw, 28px);
+  color: rgba(232, 238, 255, 0.48);
+  font: 400 9px/1.5 var(--mono);
+  letter-spacing: 0.04em;
+}
+
+.breadcrumbs a {
+  color: rgba(232, 238, 255, 0.72);
+  transition: color 160ms ease;
+}
+
+.breadcrumbs a:hover {
+  color: var(--port);
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 0.86fr) minmax(0, 1.14fr);
+  align-items: center;
+  gap: clamp(38px, 6vw, 88px);
+  padding: clamp(42px, 6vw, 82px) clamp(8px, 2vw, 28px) clamp(56px, 7vw, 94px);
+}
+
+.heroCopy {
+  max-width: 620px;
+}
+
+.eyebrow {
+  margin-bottom: 14px;
+  color: var(--port);
+  font: 500 10px/1.5 var(--mono);
+  letter-spacing: 0.12em;
+}
+
+.heroCopy h1 {
+  max-width: 12ch;
+  color: var(--ice);
+  font: 700 clamp(42px, 5.2vw, 70px) / 1.03 var(--sora);
+  letter-spacing: -0.055em;
+}
+
+.introCopy {
+  max-width: 53ch;
+  margin-top: 20px;
+  color: var(--muted);
+  font-size: clamp(15px, 1.4vw, 18px);
+  line-height: 1.7;
+}
+
+.catalogLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 23px;
+  color: var(--ice);
+  font: 600 12px/1.5 var(--sora);
+  transition: color 160ms ease;
+}
+
+.catalogLink:hover {
+  color: var(--port);
+}
+
+.catalogLink svg {
+  width: 16px;
+  height: 16px;
+  color: var(--port);
+  transition: transform 160ms ease;
+}
+
+.catalogLink:hover svg {
+  transform: translateX(3px);
+}
+
+.routePanel {
+  min-width: 0;
+  padding: clamp(20px, 3vw, 30px);
+  background: rgba(28, 36, 51, 0.72);
+  border: 1px solid var(--line);
+  border-radius: var(--c-border-radius);
+}
+
+.routeHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 20px;
+  color: rgba(232, 238, 255, 0.58);
+  font: 400 8px/1.5 var(--mono);
+  letter-spacing: 0.09em;
+}
+
+.routeFlow {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(10px, 1.7vw, 20px);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.routeNode {
+  position: relative;
+  display: flex;
+  min-width: 0;
+  min-height: 144px;
+  flex-direction: column;
+  justify-content: center;
+  padding: clamp(12px, 1.5vw, 18px);
+  background: rgba(232, 238, 255, 0.055);
+  border: 1px solid rgba(232, 238, 255, 0.12);
+  border-radius: var(--b-border-radius);
+}
+
+.routeNode:not(:last-child)::after {
+  position: absolute;
+  top: 50%;
+  right: calc(clamp(10px, 1.7vw, 20px) * -0.78);
+  z-index: 1;
+  color: var(--port);
+  content: "→";
+  font: 500 20px/1 var(--inter);
+  transform: translate(50%, -50%);
+}
+
+.routeNode > span {
+  color: var(--port);
+  font: 400 7px/1.5 var(--mono);
+  letter-spacing: 0.06em;
+}
+
+.routeNode strong {
+  margin-top: 10px;
+  color: var(--ice);
+  font: 600 clamp(14px, 1.5vw, 19px)/1.2 var(--sora);
+  letter-spacing: -0.025em;
+}
+
+.routeNode small {
+  margin-top: 8px;
+  color: rgba(232, 238, 255, 0.66);
+  font-size: 9px;
+  line-height: 1.5;
+}
+
+.distributorNode {
+  background: rgba(42, 95, 232, 0.28);
+  border-color: rgba(34, 211, 238, 0.48);
+}
+
+.distributorNode > span {
+  color: var(--ice);
+}
+
+.channelRule {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 17px;
+  color: rgba(232, 238, 255, 0.7);
+  font: 400 9px/1.5 var(--mono);
+}
+
+.channelRule > span,
+.incentiveLabel > span {
+  width: 7px;
+  height: 7px;
+  flex: 0 0 auto;
+  background: var(--port);
+  border-radius: 50%;
+  box-shadow: 0 0 0 4px rgba(34, 211, 238, 0.13);
+}
+
+.pathsSection {
+  padding: clamp(34px, 5vw, 64px) clamp(8px, 2vw, 28px) 0;
+}
+
+.sectionHeading {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(250px, 0.75fr);
+  align-items: end;
+  gap: 28px;
+}
+
+.sectionHeading h2,
+.closing h2 {
+  max-width: 16ch;
+  color: var(--ice);
+  font: 700 clamp(30px, 4vw, 48px)/1.08 var(--sora);
+  letter-spacing: -0.045em;
+}
+
+.sectionHeading > p {
+  max-width: 46ch;
+  margin-bottom: 4px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.partnerGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: clamp(26px, 4vw, 44px);
+}
+
+.partnerCard {
+  display: flex;
+  min-width: 0;
+  min-height: 495px;
+  flex-direction: column;
+  padding: clamp(22px, 3.2vw, 38px);
+  border: 1px solid rgba(232, 238, 255, 0.18);
+  border-radius: var(--c-border-radius);
+  box-shadow: 0 22px 60px rgba(0, 0, 0, 0.18);
+}
+
+.resellerCard {
+  color: var(--midnight);
+  background: var(--ice);
+  border-top: 3px solid var(--port);
+}
+
+.vendorCard {
+  color: var(--ice);
+  background: var(--graphite);
+  border-top: 3px solid var(--cobalt);
+}
+
+.cardMeta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  color: rgba(14, 26, 58, 0.56);
+  font: 400 8px/1.5 var(--mono);
+  letter-spacing: 0.1em;
+}
+
+.vendorCard .cardMeta {
+  color: rgba(232, 238, 255, 0.55);
+}
+
+.cardMark {
+  display: grid;
+  width: 36px;
+  height: 36px;
+  place-items: center;
+  color: var(--midnight);
+  background: var(--port);
+  border-radius: 50%;
+}
+
+.vendorCard .cardMark {
+  color: var(--ice);
+  background: var(--cobalt);
+}
+
+.cardMark svg {
+  width: 17px;
+  height: 17px;
+}
+
+.partnerCard h3 {
+  max-width: 18ch;
+  margin-top: 28px;
+  color: var(--midnight);
+  font: 600 clamp(24px, 2.7vw, 34px)/1.13 var(--sora);
+  letter-spacing: -0.04em;
+}
+
+.vendorCard h3 {
+  color: var(--ice);
+}
+
+.cardDescription {
+  max-width: 50ch;
+  margin-top: 13px;
+  color: rgba(14, 26, 58, 0.68);
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.vendorCard .cardDescription {
+  color: rgba(232, 238, 255, 0.7);
+}
+
+.benefits {
+  display: grid;
+  gap: 0;
+  margin: 20px 0 24px;
+  padding: 0;
+  list-style: none;
+}
+
+.benefits li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px 0;
+  color: rgba(14, 26, 58, 0.8);
+  border-top: 1px solid rgba(14, 26, 58, 0.1);
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.vendorCard .benefits li {
+  color: rgba(232, 238, 255, 0.84);
+  border-color: rgba(232, 238, 255, 0.12);
+}
+
+.benefits li::before {
+  width: 6px;
+  height: 6px;
+  flex: 0 0 auto;
+  margin-top: 4px;
+  background: var(--cobalt);
+  border-radius: 50%;
+  content: "";
+}
+
+.resellerCard .benefits li::before {
+  background: #00aebf;
+}
+
+.cardActions {
+  display: grid;
+  justify-items: start;
+  gap: 14px;
+  margin-top: auto;
+  padding-top: 18px;
+  border-top: 1px solid rgba(14, 26, 58, 0.13);
+}
+
+.vendorCard .cardActions {
+  border-color: rgba(232, 238, 255, 0.15);
+}
+
+.primaryAction {
+  display: inline-flex;
+  min-height: 42px;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+  padding: 0 15px;
+  color: #fff;
+  background: var(--cobalt);
+  border-radius: var(--b-border-radius);
+  font: 600 11px/1.35 var(--sora);
+  transition: background-color 160ms ease, transform 160ms ease;
+}
+
+.primaryAction:hover {
+  background: #1e4fd0;
+  transform: translateY(-1px);
+}
+
+.primaryAction svg {
+  width: 15px;
+  height: 15px;
+}
+
+.detailAction {
+  color: var(--midnight);
+  font: 600 10px/1.5 var(--mono);
+  transition: color 160ms ease;
+}
+
+.detailAction:hover {
+  color: var(--cobalt);
+}
+
+.vendorCard .detailAction {
+  color: rgba(232, 238, 255, 0.72);
+}
+
+.vendorCard .detailAction:hover {
+  color: var(--port);
+}
+
+.incentivePanel {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 22px;
+  margin: clamp(20px, 3vw, 30px) clamp(8px, 2vw, 28px) 0;
+  padding: clamp(20px, 3vw, 28px);
+  color: var(--ice);
+  background: var(--cobalt);
+  border: 1px solid rgba(34, 211, 238, 0.3);
+  border-radius: var(--c-border-radius);
+  box-shadow: 0 20px 54px rgba(0, 0, 0, 0.2);
+}
+
+.incentiveLabel {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  color: rgba(232, 238, 255, 0.84);
+  font: 500 8px/1.5 var(--mono);
+  letter-spacing: 0.11em;
+  white-space: nowrap;
+}
+
+.incentiveCopy h2 {
+  color: #fff;
+  font: 600 clamp(17px, 1.8vw, 21px)/1.25 var(--sora);
+  letter-spacing: -0.02em;
+}
+
+.incentiveCopy p {
+  max-width: 58ch;
+  margin-top: 5px;
+  color: rgba(232, 238, 255, 0.76);
+  font-size: 11px;
+  line-height: 1.55;
+}
+
+.incentiveAction {
+  display: inline-flex;
+  min-height: 42px;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 0 15px;
+  color: var(--midnight);
+  background: var(--ice);
+  border-radius: var(--b-border-radius);
+  font: 600 10px/1.4 var(--sora);
+  white-space: nowrap;
+  transition: background-color 160ms ease, transform 160ms ease;
+}
+
+.incentiveAction:hover {
+  background: #fff;
+  transform: translateY(-1px);
+}
+
+.incentiveAction svg {
+  width: 14px;
+  height: 14px;
+}
+
+.closing {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 30px;
+  margin: clamp(60px, 9vw, 112px) clamp(8px, 2vw, 28px) 0;
+  padding-top: 28px;
+  border-top: 1px solid var(--line);
+}
+
+.closing h2 {
+  max-width: 17ch;
+  font-size: clamp(26px, 3.4vw, 40px);
+}
+
+.closingActions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.closingPrimary,
+.closingSecondary {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 0 16px;
+  border-radius: var(--b-border-radius);
+  font: 600 11px/1.35 var(--sora);
+}
+
+.closingPrimary {
+  color: #fff;
+  background: var(--cobalt);
+  transition: background-color 160ms ease;
+}
+
+.closingPrimary:hover {
+  background: #3b6ff5;
+}
+
+.closingPrimary svg {
+  width: 15px;
+  height: 15px;
+  color: var(--port);
+}
+
+.closingSecondary {
+  color: var(--ice);
+  border: 1px solid rgba(232, 238, 255, 0.2);
+  transition: border-color 160ms ease, color 160ms ease;
+}
+
+.closingSecondary:hover {
+  color: var(--port);
+  border-color: var(--port);
+}
+
+@media (max-width: 1000px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .heroCopy {
+    max-width: 760px;
+  }
+
+  .routePanel {
+    max-width: 900px;
+  }
+
+  .partnerCard {
+    min-height: 525px;
+  }
+
+  .incentivePanel {
+    grid-template-columns: 1fr auto;
+  }
+
+  .incentiveLabel {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 700px) {
+  .main {
+    padding-top: 12px;
+    padding-bottom: 64px;
+  }
+
+  .breadcrumbs {
+    padding-inline: 4px;
+  }
+
+  .hero {
+    gap: 34px;
+    padding: 36px 4px 54px;
+  }
+
+  .heroCopy h1 {
+    font-size: clamp(38px, 11vw, 56px);
+  }
+
+  .routePanel {
+    padding: 18px;
+  }
+
+  .routeFlow {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .routeNode {
+    min-height: 96px;
+    padding: 15px;
+  }
+
+  .routeNode:not(:last-child)::after {
+    top: auto;
+    right: 50%;
+    bottom: -14px;
+    content: "↓";
+    transform: translate(50%, 50%);
+  }
+
+  .routeNode strong {
+    margin-top: 7px;
+  }
+
+  .routeNode small {
+    margin-top: 5px;
+  }
+
+  .pathsSection {
+    padding: 24px 4px 0;
+  }
+
+  .sectionHeading {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .partnerGrid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .partnerCard {
+    min-height: 0;
+    padding: 24px 21px;
+  }
+
+  .incentivePanel {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    margin-inline: 4px;
+    padding: 21px;
+  }
+
+  .incentiveLabel {
+    grid-column: auto;
+  }
+
+  .incentiveAction {
+    justify-self: start;
+  }
+
+  .closing {
+    align-items: flex-start;
+    flex-direction: column;
+    margin-inline: 4px;
+  }
+}
+
+@media (max-width: 420px) {
+  .routeHeader {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .cardActions {
+    justify-items: stretch;
+  }
+
+  .primaryAction {
+    width: 100%;
+  }
+
+  .closingActions {
+    width: 100%;
+    align-items: stretch;
+    flex-direction: column;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .breadcrumbs a,
+  .catalogLink,
+  .catalogLink svg,
+  .primaryAction,
+  .detailAction,
+  .incentiveAction,
+  .closingPrimary,
+  .closingSecondary {
+    transition: none;
+  }
+}

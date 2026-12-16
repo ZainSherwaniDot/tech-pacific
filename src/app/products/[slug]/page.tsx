@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { Suspense } from "react";
 import { getProductBySlug, products } from "@/data/products";
 import styles from "./page.module.css";
 
@@ -28,7 +29,17 @@ export async function generateMetadata({
   };
 }
 
-export default async function ProductPage({ params }: ProductPageProps) {
+export default function ProductPage({ params }: ProductPageProps) {
+  return (
+    <main className={styles.main}>
+      <Suspense fallback={<ProductPageSkeleton />}>
+        <ProductContent params={params} />
+      </Suspense>
+    </main>
+  );
+}
+
+async function ProductContent({ params }: ProductPageProps) {
   const { slug } = await params;
   const product = getProductBySlug(slug);
 
@@ -39,7 +50,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
   const emailSubject = encodeURIComponent(`${product.name} product enquiry`);
 
   return (
-    <main className={styles.main}>
+    <>
       <nav className={styles.breadcrumbs} aria-label="Breadcrumb">
         <Link href="/">Home</Link>
         <span aria-hidden="true">/</span>
@@ -111,6 +122,39 @@ export default async function ProductPage({ params }: ProductPageProps) {
       <div className={styles.backLinkWrap}>
         <Link href="/products">← Back to all products</Link>
       </div>
-    </main>
+    </>
+  );
+}
+
+function ProductPageSkeleton() {
+  return (
+    <div className={styles.loadingShell} role="status">
+      <span className={styles.screenReaderOnly}>Loading product details</span>
+      <div className={styles.loadingBreadcrumb} aria-hidden="true" />
+      <div className={`${styles.productPage} ${styles.loadingPage}`} aria-hidden="true">
+        <div className={styles.loadingIntro}>
+          <div className={`${styles.skeletonBar} ${styles.skeletonMeta}`} />
+          <div className={`${styles.skeletonBar} ${styles.skeletonTitle}`} />
+          <div className={`${styles.skeletonBar} ${styles.skeletonTitleShort}`} />
+          <div className={`${styles.skeletonBar} ${styles.skeletonBody}`} />
+          <div className={`${styles.skeletonBar} ${styles.skeletonBodyShort}`} />
+          <div className={styles.loadingActions}>
+            <div className={`${styles.skeletonBar} ${styles.skeletonButton}`} />
+            <div className={`${styles.skeletonBar} ${styles.skeletonButton}`} />
+          </div>
+          <div className={`${styles.skeletonBar} ${styles.skeletonFootnote}`} />
+        </div>
+        <div className={styles.loadingSpecs}>
+          <div className={`${styles.skeletonBar} ${styles.skeletonMeta}`} />
+          <div className={`${styles.skeletonBar} ${styles.skeletonSubheading}`} />
+          {Array.from({ length: 5 }, (_, index) => (
+            <div className={styles.loadingSpecRow} key={index}>
+              <span className={`${styles.skeletonBar} ${styles.skeletonSpecLabel}`} />
+              <span className={`${styles.skeletonBar} ${styles.skeletonSpecValue}`} />
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
   );
 }

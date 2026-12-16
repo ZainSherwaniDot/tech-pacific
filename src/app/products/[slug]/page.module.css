@@ -223,6 +223,142 @@
   font: 500 12px/1.5 var(--sora);
 }
 
+.loadingShell {
+  padding-top: 14px;
+}
+
+.screenReaderOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+  margin: -1px;
+}
+
+.loadingBreadcrumb {
+  width: 190px;
+  height: 10px;
+  margin-bottom: 28px;
+  background: rgba(232, 238, 255, 0.12);
+  border-radius: var(--z-border-radius);
+  animation: skeletonPulse 1.4s ease-in-out infinite alternate;
+}
+
+.loadingPage {
+  min-height: 520px;
+}
+
+.loadingIntro {
+  display: grid;
+  align-content: center;
+  justify-items: start;
+  gap: 17px;
+}
+
+.skeletonBar {
+  display: block;
+  background: rgba(14, 26, 58, 0.1);
+  border-radius: var(--a-border-radius);
+  animation: skeletonPulse 1.4s ease-in-out infinite alternate;
+}
+
+.skeletonMeta {
+  width: 52%;
+  height: 10px;
+  margin-bottom: 8px;
+}
+
+.skeletonTitle {
+  width: 88%;
+  height: clamp(28px, 4vw, 48px);
+}
+
+.skeletonTitleShort {
+  width: 58%;
+  height: clamp(28px, 4vw, 48px);
+  margin-top: -8px;
+}
+
+.skeletonBody {
+  width: 94%;
+  height: 12px;
+  margin-top: 6px;
+}
+
+.skeletonBodyShort {
+  width: 71%;
+  height: 12px;
+  margin-top: -9px;
+}
+
+.loadingActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.skeletonButton {
+  width: 176px;
+  height: 44px;
+  border-radius: var(--b-border-radius);
+}
+
+.skeletonFootnote {
+  width: 84%;
+  height: 8px;
+  margin-top: 10px;
+}
+
+.loadingSpecs {
+  display: flex;
+  flex-direction: column;
+  padding: clamp(20px, 3vw, 32px);
+  background: rgba(14, 26, 58, 0.045);
+  border: 1px solid rgba(14, 26, 58, 0.1);
+  border-radius: var(--b-border-radius);
+}
+
+.skeletonSubheading {
+  width: 64%;
+  height: 20px;
+  margin-bottom: 22px;
+}
+
+.loadingSpecRow {
+  display: grid;
+  grid-template-columns: minmax(80px, 0.8fr) minmax(0, 1.2fr);
+  gap: 14px;
+  padding: 13px 0;
+  border-top: 1px solid rgba(14, 26, 58, 0.1);
+}
+
+.skeletonSpecLabel,
+.skeletonSpecValue {
+  height: 9px;
+}
+
+.skeletonSpecLabel {
+  width: 78%;
+}
+
+.skeletonSpecValue {
+  width: 94%;
+}
+
+@keyframes skeletonPulse {
+  from {
+    opacity: 0.48;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
 @media (max-width: 900px) {
   .productPage {
     grid-template-columns: 1fr;
@@ -244,6 +380,19 @@
     border-radius: var(--b-border-radius);
   }
 
+  .loadingPage {
+    min-height: 0;
+  }
+
+  .loadingIntro {
+    min-height: 350px;
+  }
+
+  .loadingSpecs {
+    min-height: 280px;
+    padding: 20px;
+  }
+
   .actions {
     flex-direction: column;
   }
@@ -256,5 +405,21 @@
   .specRow {
     grid-template-columns: 1fr;
     gap: 4px;
+  }
+
+  .loadingActions {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .skeletonButton {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .loadingBreadcrumb,
+  .skeletonBar {
+    animation: none;
   }
 }
