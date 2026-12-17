@@ -43,8 +43,8 @@ export default function Header() {
             </ul>
           </li>
           <li><Link href="/about">About</Link></li>
-          <li><Link href="/blog">Blog</Link></li>
-          <li><Link href="/careers">Careers</Link></li>
+          <li className={styles.extraLink} ><Link href="/blog">Blog</Link></li>
+          <li className={styles.extraLink} ><Link href="/careers">Careers</Link></li>
           <li><Link href="/contact">Contact</Link></li>
         </ul>
       </nav>
