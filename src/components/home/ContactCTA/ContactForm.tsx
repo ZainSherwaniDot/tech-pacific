@@ -77,7 +77,11 @@ export default function ContactForm({
 
         <label className={styles.field}>
           <span>{enquiryLabel}</span>
-          <select defaultValue={defaultEnquiryType} name="enquiryType">
+          <select
+            key={defaultEnquiryType}
+            defaultValue={defaultEnquiryType}
+            name="enquiryType"
+          >
             {enquiryTypes.map((type) => (
               <option key={type}>{type}</option>
             ))}
