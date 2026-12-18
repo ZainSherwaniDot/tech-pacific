@@ -73,9 +73,9 @@ export default function PartnerApplicationPage({
             your business does, and what you&apos;d like to explore together.
           </p>
           <div className={styles.heroActions}>
-            <a className={styles.primaryAction} href="#application-form">
+            <Link className={styles.primaryAction} href="#application-form">
               Introduce your business <ArrowRight aria-hidden="true" />
-            </a>
+            </Link>
             <Link className={styles.secondaryAction} href="/partners">
               Review partner paths <ArrowUpRight aria-hidden="true" />
             </Link>

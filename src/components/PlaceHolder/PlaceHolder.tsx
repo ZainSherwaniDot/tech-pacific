@@ -68,9 +68,9 @@ export default function PlaceHolder({
         <div className={styles.heroCopy}>
           <h1>Hang on tight! <br /> {titleCopy}</h1>
           <div className={styles.heroActions}>
-            <a className={styles.primaryAction} href="#interest-form">
+            <Link className={styles.primaryAction} href="#interest-form">
               {primaryButtonText} <ArrowRight aria-hidden="true" />
-            </a>
+            </Link>
             <a className={styles.secondaryAction} href="mailto:Zain.Sherwani@TechPacificGroup.com">
               Email Tech Pacific <ArrowUpRight aria-hidden="true" />
             </a>
